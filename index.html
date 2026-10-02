@@ -22,6 +22,7 @@
 <meta name="twitter:image" content="https://www.linacastrostudio.com/assets/images/croomie-portada.webp">
 
 <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon_L.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
@@ -256,12 +257,8 @@
     font-size:20px;
   }
   .brand-mark{
-    width:42px; height:42px;
-    border-radius:50%;
-    background:var(--wine);
-    color:#fff;
-    display:flex; align-items:center; justify-content:center;
-    font-size:15px; font-weight:800;
+    height:42px; width:auto;
+    display:block;
     flex-shrink:0;
   }
   .brand .studio{ color:var(--wine); }
@@ -913,7 +910,7 @@
   .mobile-nav.open{ display:flex; }
   .mobile-nav-top{ display:flex; justify-content:space-between; align-items:center; margin-bottom:40px; gap:16px; }
   .mobile-nav-top .brand{ font-size:17px; flex-shrink:1; min-width:0; }
-  .mobile-nav-top .brand-mark{ width:34px; height:34px; font-size:12px; }
+  .mobile-nav-top .brand-mark{ height:34px; }
   .mobile-nav-top .menu-toggle{ flex-shrink:0; }
   .mobile-nav a{
     font-family:'futura-pt', sans-serif;
@@ -930,7 +927,7 @@
 <header>
   <nav class="nav">
     <a href="#top" class="brand">
-      <span class="brand-mark">LC</span>
+      <img class="brand-mark" src="assets/images/favicon_L.svg" alt="" width="17" height="42">
       <span class="name">Lina Castro <span class="studio">Studio</span></span>
     </a>
     <div class="nav-links">
@@ -951,7 +948,7 @@
 
 <div class="mobile-nav" id="mobileNav">
   <div class="mobile-nav-top">
-    <a href="#top" class="brand"><span class="brand-mark">LC</span> Lina Castro <span class="studio">Studio</span></a>
+    <a href="#top" class="brand"><img class="brand-mark" src="assets/images/favicon_L.svg" alt="" width="17" height="42"> Lina Castro <span class="studio">Studio</span></a>
     <button class="menu-toggle" id="menuClose" aria-label="Cerrar menú" style="transform:rotate(45deg)"><span></span></button>
   </div>
   <a href="#paquetes">Paquetes</a>
