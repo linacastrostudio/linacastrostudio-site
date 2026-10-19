@@ -255,12 +255,11 @@
     font-weight:700;
     font-size:20px;
   }
-  .brand-mark{
-    height:42px; width:auto;
+  .brand-logo{
+    height:54px; width:auto;
     display:block;
     flex-shrink:0;
   }
-  .brand .studio{ color:var(--wine); }
 
   .nav-links{
     display:flex;
@@ -879,7 +878,6 @@
   @media (max-width: 560px){
     .wrap{ padding:0 20px; }
     .nav{ padding:14px 20px; }
-    .brand span.name{ display:none; }
     .hero{ padding:36px 0 20px; }
     .hero-copy h1{ font-size:32px; }
     .hero-actions{ flex-direction:column; align-items:stretch; }
@@ -909,7 +907,6 @@
   .mobile-nav.open{ display:flex; }
   .mobile-nav-top{ display:flex; justify-content:space-between; align-items:center; margin-bottom:40px; gap:16px; }
   .mobile-nav-top .brand{ font-size:17px; flex-shrink:1; min-width:0; }
-  .mobile-nav-top .brand-mark{ height:34px; }
   .mobile-nav-top .menu-toggle{ flex-shrink:0; }
   .mobile-nav a{
     font-family:'futura-pt', sans-serif;
@@ -926,8 +923,7 @@
 <header>
   <nav class="nav">
     <a href="#top" class="brand">
-      <img class="brand-mark" src="assets/images/isotipo_L.svg" alt="" width="17" height="42">
-      <span class="name">Lina Castro <span class="studio">Studio</span></span>
+      <img class="brand-logo" src="assets/images/logo-lc-studio.svg" alt="Lina Castro Studio" width="84" height="54">
     </a>
     <div class="nav-links">
       <a href="#paquetes">Paquetes</a>
@@ -947,7 +943,7 @@
 
 <div class="mobile-nav" id="mobileNav">
   <div class="mobile-nav-top">
-    <a href="#top" class="brand"><img class="brand-mark" src="assets/images/isotipo_L.svg" alt="" width="17" height="42"> Lina Castro <span class="studio">Studio</span></a>
+    <a href="#top" class="brand"><img class="brand-logo" src="assets/images/logo-lc-studio.svg" alt="Lina Castro Studio" width="84" height="54"></a>
     <button class="menu-toggle" id="menuClose" aria-label="Cerrar menú" style="transform:rotate(45deg)"><span></span></button>
   </div>
   <a href="#paquetes">Paquetes</a>
