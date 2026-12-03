@@ -34,6 +34,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-3RZBF0YHK8');
+  gtag('config', 'AW-18611968949');
 </script>
 
 <link rel="preconnect" href="https://hwodppkgdwqvspkutagz.supabase.co">
@@ -1562,6 +1563,12 @@
     if (typeof gtag === 'function') gtag('event', event, params);
   }
 
+  // Conversión "Contacto" de Google Ads: se dispara en el clic, no en la carga de página
+  function trackLead(params) {
+    track('generate_lead', params);
+    track('conversion', { send_to: 'AW-18611968949/9V3UCPm308QdELW38KpF', value: 1.0, currency: 'COP' });
+  }
+
   document.addEventListener('click', (e) => {
     const link = e.target.closest('a');
     if (!link) return;
@@ -1576,7 +1583,7 @@
     if (!cta) return;
 
     if (link.href.startsWith('mailto:')) {
-      track('generate_lead', { method: 'email', cta_location: cta });
+      trackLead({ method: 'email', cta_location: cta });
       return;
     }
 
@@ -1585,7 +1592,7 @@
     if (cta === 'footer_consulta' && selectedPackage) text = WA_MESSAGES.package(selectedPackage);
     if (text) link.href = 'https://wa.me/573226074509?text=' + encodeURIComponent(text);
 
-    track('generate_lead', {
+    trackLead({
       method: 'whatsapp',
       cta_location: cta,
       package_name: cta === 'footer_consulta' ? selectedPackage || undefined : undefined,
